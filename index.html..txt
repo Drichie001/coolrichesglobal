@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COOL RICHES GLOBAL GROUP - Building Every Sector of Humanity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="COOL RICHES GLOBAL GROUP Logo" class="logo">
+        <h1>COOL RICHES GLOBAL GROUP</h1>
+        <p class="tagline">Building Every Sector of Humanity</p>
+        <p class="motto">Cool in Character. Rich in Impact. Global in Vision.</p>
+    </header>
+
+    <section class="founder">
+        <h2>The KING OF THE RICH</h2>
+        <p>Builder. Giver. Visionary. Creating legacies across 12 pillars to uplift the human race.</p>
+    </section>
+
+    <section class="pillars">
+        <h2>12 PILLARS. 1 MISSION</h2>
+        <div class="grid">
+            <a href="energy.html"><div class="card">⚡ Energy</div></a>
+            <a href="properties.html"><div class="card">🏢 Properties</div></a>
+            <a href="finance.html"><div class="card">💰 Finance</div></a>
+            <a href="logistics.html"><div class="card">🚚 Logistics</div></a>
+            <a href="lifestyle.html"><div class="card">👑 Lifestyle</div></a>
+            <a href="hospitality.html"><div class="card">🏨 Hospitality</div></a>
+            <a href="agriculture.html"><div class="card">🌾 Agriculture</div></a>
+            <a href="healthcare.html"><div class="card">🏥 Healthcare</div></a>
+            <a href="charity.html"><div class="card">❤️ Charity Foundation</div></a>
+            <a href="academy.html"><div class="card">🎓 Entrepreneurship Academy</div></a>
+            <a href="media.html"><div class="card">📺 Media Channel</div></a>
+            <a href="social.html"><div class="card">🤝 Social Club</div></a>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Connect With The King</h2>
+        <p>WhatsApp: <a href="https://wa.me/2349127194313">09127194313</a></p>
+        <p>Email: <a href="mailto:king@coolrichesglobal.com">king@coolrichesglobal.com</a></p>
+    </section>
+
+    <footer>
+        <p>© 2026 COOL RICHES GLOBAL GROUP. Building Legacies That Outlive Us.</p>
+    </footer>
+</body>
+</html>

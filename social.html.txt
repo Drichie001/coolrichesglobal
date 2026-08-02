@@ -1,0 +1,4 @@
+<!DOCTYPE html><html><head><title>Social Club - COOL RICHES GLOBAL GROUP</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>🤝 Social Club</h1><p>Where Leaders Connect.</p></header>
+<section style="padding:40px;"><p>Exclusive network for investors, CEOs, and visionaries. Private events & deals.</p></section>
+<footer><a href="index.html">← Back to Home</a></footer></body></html>

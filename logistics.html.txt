@@ -1,0 +1,4 @@
+<!DOCTYPE html><html><head><title>Logistics - COOL RICHES GLOBAL GROUP</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>🚚 Logistics</h1><p>Moving The World. Connecting Markets.</p></header>
+<section style="padding:40px;"><p>Freight, shipping, and supply chain solutions across Africa and beyond.</p></section>
+<footer><a href="index.html">← Back to Home</a></footer></body></html>
